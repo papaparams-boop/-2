@@ -1,0 +1,23 @@
+{
+  "name": "Экзамен-тренажёр ДПФ — 87 вопросов",
+  "short_name": "ДПФ Тест",
+  "description": "Тренажёр для проверки знаний требований пожарной безопасности",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f5f5f7",
+  "theme_color": "#1d4ed8",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
